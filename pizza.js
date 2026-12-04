@@ -9,5 +9,6 @@ function order() {
         alert("You can only select up to 5 toppings.");
         return false;
     }
+    alert("Your order has been placed successfully!");
     return true;
 }
