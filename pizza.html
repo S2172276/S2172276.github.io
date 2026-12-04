@@ -7,17 +7,18 @@
     <a href ="data_analysis.html">My Data Analysis</a>
     <a href ="python_game.html">My Python Games</a>
     <a href ="js_game.html">My JavaScript Games</a>
-    <a href ="pizza.html">My Pizza Ordering Game</a> <p></p> <br>
+    <a href ="pizza.html">My Pizza Ordering Game</a>
+    <a href = "index.html">Home Page</a> <p></p> <br>
     <h1>My Pizza Ordering Game</h1>
     <p> Have fun ordering your pizza!</p>
     <h2>Order your pizza!</h2>
-    <div>
+    <div class="choices">
         <h3>Pizza Size</h3>
         <input type="radio" name="size" value="small"> Small (7") (6.99)<br>
         <input type="radio" name="size" value="medium"> Medium (11") (10.99)<br>
         <input type="radio" name="size" value="large"> Large (14") (14.99)<br>
     </div>
-    <div>
+    <div class="choices">
         <h3>Pizza Crust</h3>
         Choose your crust type:
         <select id="crust">
@@ -27,7 +28,7 @@
             <option value="deep dish">Deep Dish Crust</option>
         </select>
     </div>
-    <div>
+    <div class="choices">
         <h3>Pizza Sauce</h3>
         <input type="radio" name="sauce" value="tomato"> Tomato (2.99)<br>
         <input type="radio" name="sauce" value="marinara"> Marinara (2.99)<br>
@@ -37,7 +38,7 @@
         <input type="radio" name="sauce" value="pesto"> Pesto (3.49)<br>
         <input type="radio" name="sauce" value="none"> None (0.00)<br>
     </div>
-    <div id = "toppings">
+    <div class="choices" id="toppings">
         <h3>Pizza Toppings</h3>
         You can add up to 5 toppings.
         <input type="checkbox" name="toppings" value="pepperoni"> Pepperoni<br>
@@ -50,13 +51,13 @@
         <input type="checkbox" name="toppings" value="pineapple"> Pineapple(+0.10)<br>
         <input type="checkbox" name="toppings" value="extra cheese"> Extra Cheese(+0.10)<br>
     </div>
-    <div>
+    <div class="choices">
         <h3> Would you like to add an extra dish? If so, select them:</h3>
         <input type="checkbox" name="extra_dish" value="garlic bread"> Garlic Bread (+3.50)<br>
         <input type="checkbox" name="extra_dish" value="chicken wings"> Chicken Wings (+4.00)<br>
         <input type="checkbox" name="extra_dish" value="soda"> Soda (+1.50)<br>
     </div>
-    <div>
+    <div class="choices">
         <h3>Delivery Information</h3>
         <input type="text" id="zip_code" placeholder="Enter your zip code here">
     </div>

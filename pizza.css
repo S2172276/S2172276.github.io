@@ -1,3 +1,9 @@
 body {
 background-color: #ffbc03;
 }
+choices {
+    background-color: #11e00ed2;
+    padding: 10px;
+    margin-bottom: 10px;
+    border-radius: 5px;
+}
