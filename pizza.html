@@ -12,13 +12,13 @@
     <h1>My Pizza Ordering Game</h1>
     <p> Have fun ordering your pizza!</p>
     <h2>Order your pizza!</h2>
-    <div class="choices">
+    <div id = "size" class="choices">
         <h3>Pizza Size</h3>
         <input type="radio" name="size" value="small"> Small (7") (6.99)<br>
         <input type="radio" name="size" value="medium"> Medium (11") (10.99)<br>
         <input type="radio" name="size" value="large"> Large (14") (14.99)<br>
     </div>
-    <div class="choices">
+    <div id = "crust" class="choices">
         <h3>Pizza Crust</h3>
         Choose your crust type:
         <select id="crust">
@@ -28,41 +28,41 @@
             <option value="deep dish">Deep Dish Crust</option>
         </select>
     </div>
-    <div class="choices">
+    <div id = "sauce" class="choices">
         <h3>Pizza Sauce</h3>
-        <input type="radio" name="sauce" value="tomato"> Tomato (2.99)<br>
-        <input type="radio" name="sauce" value="marinara"> Marinara (2.99)<br>
-        <input type="radio" name="sauce" value="alfredo"> Alfredo (3.49)<br> 
-        <input type="radio" name="sauce" value="cream cheese"> Cream Cheese (3.49)<br>
-        <input type="radio" name="sauce" value="BBQ"> BBQ (3.49)<br>
-        <input type="radio" name="sauce" value="pesto"> Pesto (3.49)<br>
+        <input type="radio" name="sauce" value="tomato"> Tomato ($2.99)<br>
+        <input type="radio" name="sauce" value="marinara"> Marinara ($2.99)<br>
+        <input type="radio" name="sauce" value="alfredo"> Alfredo ($3.49)<br> 
+        <input type="radio" name="sauce" value="cream cheese"> Cream Cheese ($3.49)<br>
+        <input type="radio" name="sauce" value="BBQ"> BBQ ($3.49)<br>
+        <input type="radio" name="sauce" value="pesto"> Pesto ($3.49)<br>
         <input type="radio" name="sauce" value="none"> None (0.00)<br>
     </div>
     <div class="choices" id="toppings">
         <h3>Pizza Toppings</h3>
         You can add up to 5 toppings.
-        <input type="checkbox" name="toppings" value="pepperoni"> Pepperoni<br>
-        <input type="checkbox" name="toppings" value="mushrooms"> Mushrooms(+0.25)<br>
-        <input type="checkbox" name="toppings" value="onions"> Onions<br>
-        <input type="checkbox" name="toppings" value="sausage"> Sausage(+0.75)<br>
-        <input type="checkbox" name="toppings" value="bacon"> Bacon(+0.50)<br>
-        <input type="checkbox" name="toppings" value="olives"> Olives(+0.25)<br>
-        <input type="checkbox" name="toppings" value="green peppers"> Green Peppers(+0.25)<br>
-        <input type="checkbox" name="toppings" value="pineapple"> Pineapple(+0.10)<br>
-        <input type="checkbox" name="toppings" value="extra cheese"> Extra Cheese(+0.10)<br>
+        <input type="checkbox" name="toppings" value="pepperoni"> Pepperoni (+$0.50)<br>
+        <input type="checkbox" name="toppings" value="mushrooms"> Mushrooms(+$0.25)<br>
+        <input type="checkbox" name="toppings" value="onions"> Onions (+$0.25)<br>
+        <input type="checkbox" name="toppings" value="sausage"> Sausage(+$0.75)<br>
+        <input type="checkbox" name="toppings" value="bacon"> Bacon(+$0.50)<br>
+        <input type="checkbox" name="toppings" value="olives"> Olives(+$0.25)<br>
+        <input type="checkbox" name="toppings" value="green peppers"> Green Peppers(+$0.25)<br>
+        <input type="checkbox" name="toppings" value="pineapple"> Pineapple(+$0.10)<br>
+        <input type="checkbox" name="toppings" value="extra cheese"> Extra Cheese(+$0.10)<br>
     </div>
-    <div class="choices">
+    <div class="choices" id="extra_dishes">
         <h3> Would you like to add an extra dish? If so, select them:</h3>
-        <input type="checkbox" name="extra_dish" value="garlic bread"> Garlic Bread (+3.50)<br>
-        <input type="checkbox" name="extra_dish" value="chicken wings"> Chicken Wings (+4.00)<br>
-        <input type="checkbox" name="extra_dish" value="soda"> Soda (+1.50)<br>
+        <input type="checkbox" name="extra_dish" value="garlic bread"> Garlic Bread (+$3.50)<br>
+        <input type="checkbox" name="extra_dish" value="chicken wings"> Chicken Wings (+$4.00)<br>
+        <input type="checkbox" name="extra_dish" value="soda"> Soda (+$1.50)<br>
     </div>
-    <div class="choices">
+    <div id = "zip_code" class="choices">
         <h3>Delivery Information</h3>
         <input type="text" id="zip_code" placeholder="Enter your zip code here">
     </div>
     <div class="choices">
-        <button id="order_button" onclick = "order()">Place Order</button>
+        <button id="order_button" onclick = "validate()" and "order()">Place Order</button>
     </div>
     <script src="pizza.js"></script>
 </body>
