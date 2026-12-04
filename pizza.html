@@ -37,8 +37,9 @@
         <input type="radio" name="sauce" value="pesto"> Pesto (3.49)<br>
         <input type="radio" name="sauce" value="none"> None (0.00)<br>
     </div>
-    <div>
+    <div id = "toppings">
         <h3>Pizza Toppings</h3>
+        You can add up to 5 toppings.
         <input type="checkbox" name="toppings" value="pepperoni"> Pepperoni<br>
         <input type="checkbox" name="toppings" value="mushrooms"> Mushrooms(+0.25)<br>
         <input type="checkbox" name="toppings" value="onions"> Onions<br>
@@ -58,6 +59,9 @@
     <div>
         <h3>Delivery Information</h3>
         <input type="text" id="zip_code" placeholder="Enter your zip code here">
+    </div>
+    <div>
+        <button id="order_button" onclick = "order()">Place Order</button>
     </div>
     <script src="pizza.js"></script>
 </body>
